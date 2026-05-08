@@ -1,0 +1,39 @@
+docker-compose up -d
+docker ps
+docker exec -it mongodb mongosh
+db (aparece os bancos criados
+use portal educacional	
+//collection:
+
+db.createCollection("cursos") //criar banco
+//db.cursos.insertMany([{},{}, {}]) //lista de objs insertmany inserir vcarios objs
+
+db.cursos.insertMany([
+{nome: "Inteligência Artificial"},
+{nome: "Engenharia de Dados"},
+{nome: "Programação"}])   ///ctrl shift V pra colar no terminal
+
+db.createCollection("matérias")
+
+db.matérias.insertMany([
+{nome: "Programação I", curso: "Inteligência Artificial"},
+{nome: "Calculo ", curso: "Engenharia de Dados"},
+{nome: "Web I", curso: "Programação"}])
+
+//criar 2 alunos e 2 professores com idades nome e diciplina
+
+db.createCollection("aluno")
+db.createCollection("professores")
+
+db.aluno.insertMany([
+{nome: "Lalisa", idade: 28, curso: "Inteligência Artificial"},
+{nome: "Jisoo ", idade: 29, curso: "Engenharia de Dados"}])
+
+db.professores.insertMany([
+{nome: "Rosé", idade: 29, matéria: "Inteligência Artificial"},
+{nome: "Irene", idade: 33, matéria: "Engenharia de Dados"}])
+
+
+show collections //ver m9nhas collections 	
+db.cursos.find() //ver os meus cursos
+db.matérias.find()

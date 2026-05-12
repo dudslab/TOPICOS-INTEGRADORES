@@ -1,0 +1,142 @@
+criar aquivo
+touch aulaexjavascript
+//exemplo 1
+//usando var (escopo global/função)
+
+-= aula 1105 =-
+
+>Abrir code space
+>Criar a pasta AulaJavaScript
+>No terminal $ touch aula_ex01.js
+>Código:
+
+-= 
+/**
+ * Exemplo 1
+ * Usando var (escopo global/função)
+ *  **/
+
+/*var nome = "Rafael";
+console.log(nome);
+
+if(true){
+    var nome = "Maria";
+    console.log(nome);
+}
+
+console.log(nome);
+
+
+let idade = "34";
+console.log(idade);
+
+if(true){
+    let idade = "Maria";
+    console.log(idade);
+}
+
+console.log(idade);
+
+*/
+
+const pi = 3.14;
+console.log(pi);
+
+if(true){
+    const pi = 3.14159;
+    console.log(pi);
+}
+
+//pi = ;
+console.log(pi);
+ =-
+
+-=
+
+>Ir no terminal $ touch aula_Ex02.js 
+//Exemplo 2
+
+/*
+//Função simples
+function saudacao(nome){
+    return "Olá, " + nome + "!"
+}
+
+console.log(saudacao("Rafael"));
+*/
+/*
+//Função anônima
+const soma = function (a, b){
+    return a + b;
+}
+
+console.log(soma(3, 4));
+*/
+
+/*
+//Arrow Function (função seta)
+const multiplicacao = (x, y)=> x * y;
+console.log(multiplicacao(5, 6));
+*/
+
+//Exemplo 3
+// ???
+/*
+const pessoa = {
+    nomeUsuario: "Rafael Marinho",
+    idade: 35,
+    email: "rafaelmarinho@unipam.edu.br",
+    usuario: "rafaelMarinho",
+    saudar: () => {
+        return `Oi, meu nome é ${pessoa.nomeUsuario}, e eu sou um ${pessoa.usuario}`;
+    }
+}
+console.log(pessoa.nomeUsuario, pessoa.idade);
+console.log(pessoa.saudar());
+*/ =-
+
+-= 
+>Ir no terminal e usar $ touch aula_Ex03.js
+
+//Exemplo 3
+//
+
+class Animal{
+    constructor(nome, tipo){
+        this.nome = nome;
+        this.tipo = tipo;
+    }
+    exibirInformacoes(){
+        return `Este é um ${this.tipo} chamado ${this.nome}`;
+    }
+}
+
+const cachorro = new Animal("Max", "Cachorro");
+const gato = new Animal("Bella", "Gato");
+console.log(cachorro.exibirInformacoes());
+console.log(gato.exibirInformacoes());
+ =-
+
+-= 
+>Ir no terminal e usar $ touch aula_Ex04.js
+//Exemplo 4
+function exibirInfoProduto(produto){
+    return `Produto: ${produto.nome},
+    Preço: ${produto.preco.toFixed(2)},
+    Estoque: ${produto.estoque} unidade(s).` 
+}
+const produto1 = {
+    nome: "Notebook",
+    preco: 3500.5,
+    estoque: 15
+}
+const produto2 = {
+    nome: "Monitor",
+    preco: 1200.5,
+    estoque: 98
+}
+//console.log(exibirInfoProduto(produto1));
+console.log(produto1);
+//console.log(exibirInfoProduto(produto2));
+console.log(produto2);
+ =-
